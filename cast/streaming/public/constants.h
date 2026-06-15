@@ -19,8 +19,9 @@
 namespace openscreen::cast {
 
 // Default target playout delay. The playout delay is the window of time between
-// capture from the source until presentation at the receiver.
-inline constexpr std::chrono::milliseconds kDefaultTargetPlayoutDelay(400);
+// capture from the source until presentation at the receiver. 200ms reflects
+// what modern Cast clients use in practice.
+inline constexpr std::chrono::milliseconds kDefaultTargetPlayoutDelay(200);
 
 // Default UDP port, bound at the Receiver, for Cast Streaming. An
 // implementation is required to use the port specified by the Receiver in its
